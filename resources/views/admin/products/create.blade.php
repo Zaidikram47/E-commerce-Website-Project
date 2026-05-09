@@ -1,0 +1,9 @@
+@extends('layouts.admin')
+@section('title', 'New product')
+@section('page-title', 'New product')
+
+@section('content')
+<form method="POST" action="{{ route('admin.products.store') }}" enctype="multipart/form-data">
+    @include('admin.products._form')
+</form>
+@endsection

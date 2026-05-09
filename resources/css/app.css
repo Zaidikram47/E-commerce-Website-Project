@@ -1,0 +1,40 @@
+@import 'datatables.net-dt/css/dataTables.dataTables.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-md bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 disabled:opacity-50;
+    }
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-md bg-white px-4 py-2 text-sm font-semibold text-gray-900 ring-1 ring-inset ring-gray-300 transition hover:bg-gray-50;
+    }
+    .btn-danger {
+        @apply inline-flex items-center justify-center rounded-md bg-red-600 px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-red-500;
+    }
+    .input {
+        @apply block w-full rounded-md border-0 py-2 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm;
+    }
+    .label {
+        @apply block text-sm font-medium leading-6 text-gray-900;
+    }
+    .card {
+        @apply bg-white rounded-lg shadow-sm ring-1 ring-gray-200;
+    }
+}
+
+table.dataTable {
+    @apply text-sm;
+}
+table.dataTable thead th {
+    @apply bg-gray-50 text-gray-700 font-semibold;
+}
+.dataTables_wrapper {
+    @apply text-sm;
+}
+
+[x-cloak] {
+    display: none !important;
+}
